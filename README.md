@@ -52,6 +52,18 @@ I am a **Data Science and AI student** (Year 2) with a passion for building inte
 <a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="42" height="42" /></a></p><br>
 
 ---
+## Activity
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MadhuryaPasan/MadhuryaPasan/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MadhuryaPasan/MadhuryaPasan/output/pacman-contribution-graph.svg">
+  <img alt="Pacman contribution graph" src="https://raw.githubusercontent.com/MadhuryaPasan/MadhuryaPasan/output/pacman-contribution-graph.svg">
+</picture>
+
+</div>
+---
 
 ###  I’m interested in
 - Artificial Intelligence
@@ -79,6 +91,5 @@ I am a **Data Science and AI student** (Year 2) with a passion for building inte
 ### How to reach me:
 * **Email**: [Sharunadrc@gmail.com](Sharunadrc@gmail.com)
 * **LinkedIn**: [chinthaka-sharuna](www.linkedin.com/in/chinthaka-sharuna)
-
 
 ---
